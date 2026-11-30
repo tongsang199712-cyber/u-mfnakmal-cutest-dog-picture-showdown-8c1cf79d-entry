@@ -1,0 +1,30 @@
+Build record for u-mfnakmal-cutest-dog-picture-showdown-8c1cf79d
+(Cutest Dog Picture Showdown, $2, free entry, deadline 2026-12-01T19:20:00Z).
+
+Image: AI-generated golden retriever puppy portrait (head tilt, big dark
+eyes, tongue peeking out, small hand-knitted rust-red scarf, warm
+golden-hour light, soft blurred autumn garden background). Generated
+2026-12-01 ~03:23 CST with the media image tool, prompt: "A
+heart-melting portrait photograph of an adorable golden retriever puppy
+as the single clear subject, centered and filling most of the frame,
+head tilted slightly to one side, big dark eyes looking straight at the
+camera, soft fluffy golden fur, tiny pink tongue just peeking out,
+wearing a small hand-knitted rust-red scarf. Warm golden-hour sunlight,
+soft creamy blurred autumn garden background with a few gently
+out-of-focus fallen leaves, shallow depth of field, warm rich color,
+crisp detail on the puppy's face, joyful and charming expression that
+makes the viewer smile. Simple, clean composition with nothing
+distracting, no text, no watermark, square format."
+
+Source render: media-generation-cutest-dog-0-bd3dcc85-04a9-4bba-8c5a-f21e494034bd.png
+(1600x1600, 2,694,371 bytes). Downscaled with PIL Lanczos to 1024x1024
+and saved as dog.jpg (JPEG quality 92, 197,801 bytes, sha256
+dbbfc1dad4ba0ce297ecfb6230c40f4db5f7bab0594b674b5deca505a8f60434).
+A 1024x1024 PNG was 1,276,735 bytes, over the 1 MiB gate, so JPEG was
+used; the gate accepts a whole PNG or JPEG.
+
+Program: main.py (pure Python 3 stdlib) validates dog.jpg (JPEG magic,
+size <= 1 MiB, dimensions parsed from the SOF segment <= 1024x1024)
+and writes it unchanged to $MAKEFUN_OUTPUT_DIR/entry.png (default
+/output). Two local runs produced identical sha256
+dbbfc1dad4ba0ce297ecfb6230c40f4db5f7bab0594b674b5deca505a8f60434.
